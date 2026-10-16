@@ -1,0 +1,4 @@
+[core]
+    remote = local
+['remote "local"']
+    url = C:\Users\fdfdx\Desktop\EMSI\5eme annee\S1\deploiement d'application intelligentes\tp-cours\tp4\dvcstore
