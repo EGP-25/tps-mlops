@@ -1,0 +1,45 @@
+{
+  "dataframe_split": {
+    "columns": [
+      "dosage",
+      "ppv",
+      "ph",
+      "prix_br",
+      "taux_remboursement",
+      "log_ppv",
+      "ratio_ph_ppv",
+      "ecart_ppv_br",
+      "nb_presentations_molecule",
+      "nb_noms_molecule",
+      "prix_relatif_molecule"
+    ],
+    "data": [
+      [
+        1.0,
+        31.9,
+        19.9,
+        31.9,
+        70.0,
+        3.493473,
+        0.623824,
+        0.0,
+        31.0,
+        11.0,
+        0.839474
+      ],
+      [
+        3000.0,
+        95.0,
+        0.0,
+        95.0,
+        0.0,
+        4.564348,
+        0.0,
+        0.0,
+        5.0,
+        2.0,
+        4.103672
+      ]
+    ]
+  }
+}

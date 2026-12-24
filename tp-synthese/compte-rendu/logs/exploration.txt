@@ -1,0 +1,29 @@
+fichier: data\brut\ref-des-medicaments-cnops-2014.xlsx
+taille: 530243 octets (attendue 530243)
+md5: 68a57c72d5eeb4c5256fba3322393d32
+empreinte conforme: True
+dimensions: 5917 lignes, 12 colonnes
+colonnes: CODE, NOM, DCI1, DOSAGE1, UNITE_DOSAGE1, FORME, PRESENTATION, PPV, PH, PRIX_BR, PRINCEPS_GENERIQUE, TAUX_REMBOURSEMENT
+valeurs manquantes:
+CODE                    0
+NOM                     0
+DCI1                    0
+DOSAGE1               181
+UNITE_DOSAGE1         171
+FORME                   0
+PRESENTATION            0
+PPV                     0
+PH                      0
+PRIX_BR                 0
+PRINCEPS_GENERIQUE      0
+TAUX_REMBOURSEMENT      0
+cible PRINCEPS_GENERIQUE:
+PRINCEPS_GENERIQUE
+P    3031
+G    2886
+taux de remboursement:
+TAUX_REMBOURSEMENT
+70%    3940
+0%     1977
+prix public PPV: mediane 65.40 DH, maximum 38480 DH
+molecules DCI1 differentes: 1134

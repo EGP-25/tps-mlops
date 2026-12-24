@@ -1,0 +1,16 @@
+preparation: 4437 lignes d'entrainement et 1480 lignes de test
+entrainement termine: hist_gradient_boosting
+evaluation: F1=0.8218 precision=0.8041 rappel=0.8404
+🏃 View run preparer at: http://127.0.0.1:5000/#/experiments/2/runs/8e8cd9868e964264ab4fe9e5fc77322c
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+🏃 View run entrainer at: http://127.0.0.1:5000/#/experiments/2/runs/bffe6b4d1a0f4a5eb77276c96e1d411e
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+🏃 View run evaluer at: http://127.0.0.1:5000/#/experiments/2/runs/4472e7454e914bab993855bd0fc4e72f
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+modele accepte (F1 0.8218 >= 0.75) et enregistre
+🏃 View run pipeline at: http://127.0.0.1:5000/#/experiments/2/runs/df17035922384660931788c8a54062fe
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+
+Successfully registered model 'medicament-generique'.
+2026/10/16 10:57:44 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: medicament-generique, version 1
+Created version '1' of model 'medicament-generique'.

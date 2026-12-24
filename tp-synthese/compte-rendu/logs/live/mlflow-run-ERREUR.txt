@@ -1,0 +1,15 @@
+🏃 View run caring-seal-496 at: http://127.0.0.1:5000/#/experiments/0/runs/d38e093e677e4b7a8e120dd7118436e3
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/0
+
+2026/10/16 11:00:29 INFO mlflow.projects.utils: === Created directory C:\Users\fdfdx\AppData\Local\Temp\tmp254u9vhm for downloading remote URIs passed to arguments of type 'path' ===
+2026/10/16 11:00:29 INFO mlflow.projects.backend.local: === Running command 'python pipeline.py' in run with ID 'd38e093e677e4b7a8e120dd7118436e3' === 
+Traceback (most recent call last):
+  File "C:\Users\fdfdx\Desktop\EMSI\5eme annee\S1\deploiement d'application intelligentes\tp-synthese\projet-medicaments\pipeline.py", line 73, in <module>
+    main()
+  File "C:\Users\fdfdx\Desktop\EMSI\5eme annee\S1\deploiement d'application intelligentes\tp-synthese\projet-medicaments\pipeline.py", line 33, in main
+    with mlflow.start_run(run_name="pipeline"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\fdfdx\Desktop\EMSI\5eme annee\S1\deploiement d'application intelligentes\tp-synthese\projet-medicaments\.venv\Lib\site-packages\mlflow\tracking\fluent.py", line 596, in start_run
+    raise MlflowException(
+mlflow.exceptions.MlflowException: Cannot start run with ID d38e093e677e4b7a8e120dd7118436e3 because active experiment ID does not match environment run ID. Make sure --experiment-name or --experiment-id matches experiment set with set_experiment(), or just use command-line arguments
+2026/10/16 11:01:00 ERROR mlflow.cli: === Run (ID 'd38e093e677e4b7a8e120dd7118436e3') failed ===

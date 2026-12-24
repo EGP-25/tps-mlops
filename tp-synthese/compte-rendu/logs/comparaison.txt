@@ -1,0 +1,8 @@
+$ python src/comparer.py
+entrainement 4437 lignes, test 1480 lignes
+variables (11): dosage, ppv, ph, prix_br, taux_remboursement, log_ppv, ratio_ph_ppv, ecart_ppv_br, nb_presentations_molecule, nb_noms_molecule, prix_relatif_molecule
+hist_gradient_boosting: F1=0.8218 precision=0.8041 rappel=0.8404 duree=80.87s
+boosting_simple: F1=0.7924 precision=0.7648 rappel=0.8220 duree=0.99s
+regression_logistique: F1=0.6462 precision=0.6885 rappel=0.6088 duree=0.10s
+arbre_decision: F1=0.7900 precision=0.7545 rappel=0.8291 duree=0.25s
+plus_proches_voisins: F1=0.7429 precision=0.7130 rappel=0.7754 duree=0.18s

@@ -1,0 +1,21 @@
+preparation: 4437 lignes d'entrainement et 1480 lignes de test
+entrainement termine: boosting_simple
+evaluation: F1=0.7924 precision=0.7648 rappel=0.8220
+🏃 View run preparer at: http://127.0.0.1:5000/#/experiments/2/runs/9d325c8ea4db4ea096fba9c54b0dbe62
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+🏃 View run entrainer at: http://127.0.0.1:5000/#/experiments/2/runs/3d84db10ade848daa0b6a198cd1c3c1d
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+🏃 View run evaluer at: http://127.0.0.1:5000/#/experiments/2/runs/82beca3a7e9c46bea3a63e1cb29df997
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+modele accepte (F1 0.7924 >= 0.75) et enregistre
+🏃 View run pipeline at: http://127.0.0.1:5000/#/experiments/2/runs/80fb0b2de19749f6827117f6f1417dd2
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+🏃 View run fearless-stork-23 at: http://127.0.0.1:5000/#/experiments/0/runs/a2e96e4e73b841b995b96560e7716cb9
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/0
+
+2026/10/16 11:01:55 INFO mlflow.projects.utils: === Created directory C:\Users\fdfdx\AppData\Local\Temp\tmpenzgkytn for downloading remote URIs passed to arguments of type 'path' ===
+2026/10/16 11:01:55 INFO mlflow.projects.backend.local: === Running command 'python pipeline.py' in run with ID 'a2e96e4e73b841b995b96560e7716cb9' === 
+Registered model 'medicament-generique' already exists. Creating a new version of this model...
+2026/10/16 11:06:36 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: medicament-generique, version 2
+Created version '2' of model 'medicament-generique'.
+2026/10/16 11:06:38 INFO mlflow.projects: === Run (ID 'a2e96e4e73b841b995b96560e7716cb9') succeeded ===

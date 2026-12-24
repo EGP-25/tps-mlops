@@ -1,0 +1,15 @@
+$ python src/preparer.py
+preparation: 4437 lignes d'entrainement et 1480 lignes de test
+
+$ python src/entrainer.py
+entrainement termine: hist_gradient_boosting
+
+$ python src/evaluer.py
+evaluation: F1=0.8218 precision=0.8041 rappel=0.8404
+
+metrics.json
+{
+  "f1": 0.8218232044198895,
+  "precision": 0.8040540540540541,
+  "rappel": 0.8403954802259888
+}

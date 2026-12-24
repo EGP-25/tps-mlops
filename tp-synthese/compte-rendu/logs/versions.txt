@@ -1,0 +1,5 @@
+systeme Windows-10-10.0.26200-SP0
+python 3.11.9
+pandas 3.0.6
+scikit-learn 1.9.1
+mlflow ABSENT No module named 'mlflow'

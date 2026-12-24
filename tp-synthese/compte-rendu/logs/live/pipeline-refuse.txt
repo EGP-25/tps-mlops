@@ -1,0 +1,13 @@
+preparation: 4437 lignes d'entrainement et 1480 lignes de test
+entrainement termine: regression_logistique
+evaluation: F1=0.6462 precision=0.6885 rappel=0.6088
+🏃 View run preparer at: http://127.0.0.1:5000/#/experiments/2/runs/e4204c3560ad48adabd3029c9c983934
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+🏃 View run entrainer at: http://127.0.0.1:5000/#/experiments/2/runs/6f00896c53d24f669f740298ef6420ba
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+🏃 View run evaluer at: http://127.0.0.1:5000/#/experiments/2/runs/512551b604e44248878c52d024671939
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+🏃 View run pipeline at: http://127.0.0.1:5000/#/experiments/2/runs/02fe6ee2f18247a191e4cd6490868cfa
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/2
+
+modele refuse : F1 0.6462 < seuil 0.75

@@ -1,0 +1,10 @@
+version 2: F1 = 0.7924
+version 1: F1 = 0.8218
+production = version 1, staging = version 2
+chargement par alias, sans numero de version dans le code
+alias production -> version 1, prediction = 0
+promotion: staging devient production
+alias production -> version 2, prediction = 0
+retour arriere: production revient sur la meilleure version
+alias production -> version 1, prediction = 0
+
